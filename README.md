@@ -1,6 +1,6 @@
 # 🚦 Enhanced Traffic Management System
 
-An advanced AI-powered traffic management system that uses YOLO (You Only Look Once) object detection to analyze vehicle traffic and optimize signal timing in real-time.
+An AI-powered traffic management system that uses YOLO (You Only Look Once) object detection to analyze vehicle traffic and optimize signal timing in real-time.
 
 ## ✨ Features
 
